@@ -1,0 +1,79 @@
+Kali Credentials
+
+Username - kali
+Password - kali
+
+Metasploitable Credentials
+
+Username - msfadmin
+Password - msfadmin
+
+Windows XP Product Key
+T7C4Q-47VGM-R7J6B-VPJ84-JPJ93
+
+
+List of Demo websites of security testing purpose
+The following websites can be used for learning and pen testing web applications. These websites are vulnerable and can be used for security training purpose.
+http://demo.testfire.net
+http://testfire.net
+http://testphp.vulnweb.com
+http://testasp.vulnweb.com
+http://testaspnet.vulnweb.com
+http://zero.webappsecurity.com
+http://crackme.cenzic.com
+http://www.webscantest.com
+http://scanme.nmap.org/
+https://pentest-ground.com/
+Websites which can be used for Penetration testing
+Banking Website
+https://demo.testfire.net/login.jsp
+Ecommerce Website
+https://juice-shop.herokuapp.com/#/login
+Vulnerable Site for testing different attacks
+http://<your-metasploitable-ip>/mutillidae
+http://<your-metasploitable-ip>/dvwa
+More Vulnerable Test Websites
+http://www.vulnweb.com/
+http://testphp.vulnweb.com/
+WP Website to run WPScan
+https://localwp.com
+https://wpdemo.net
+
+
+Prac 3:
+
+
+Part A: Nmap Host, Port & Service Scanning (Target: Metasploitable2)
+
+sudo nmap -v -p 0-65535 -A <IP_ADDRESS> -oA metasploitable2
+
+sudo nmap -sS -O <IP_ADDRESS>
+
+sudo nmap -sV <IP_ADDRESS>
+
+
+Part B: DNS & Domain Enumeration (Target: packethub.com / facebook.com)
+
+host packethub.com
+host -t ns packethub.com
+host -t mx packethub.com
+nslookup packethub.com
+nslookup
+
+Inside the > prompt, type:
+set type=ns
+packethub.com
+exit
+
+dig packethub.com
+dig packethub.com mx
+dig packethub.com a
+dig packethub.com ns
+
+whois facebook.com
+
+dnsrecon -t std -d www.packethub.com
+
+Part c:
+
+wafw00f https://demo.owasp-juice.shop/

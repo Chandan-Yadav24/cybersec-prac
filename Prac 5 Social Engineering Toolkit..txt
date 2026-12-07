@@ -1,0 +1,62 @@
+Kali Credentials
+
+Username - kali
+Password - kali
+
+Metasploitable Credentials
+
+Username - msfadmin
+Password - msfadmin
+
+Windows XP Product Key
+T7C4Q-47VGM-R7J6B-VPJ84-JPJ93
+
+
+List of Demo websites of security testing purpose
+The following websites can be used for learning and pen testing web applications. These websites are vulnerable and can be used for security training purpose.
+http://demo.testfire.net
+http://testfire.net
+http://testphp.vulnweb.com
+http://testasp.vulnweb.com
+http://testaspnet.vulnweb.com
+http://zero.webappsecurity.com
+http://crackme.cenzic.com
+http://www.webscantest.com
+http://scanme.nmap.org/
+https://pentest-ground.com/
+Websites which can be used for Penetration testing
+Banking Website
+https://demo.testfire.net/login.jsp
+Ecommerce Website
+https://juice-shop.herokuapp.com/#/login
+Vulnerable Site for testing different attacks
+http://<your-metasploitable-ip>/mutillidae
+http://<your-metasploitable-ip>/dvwa
+More Vulnerable Test Websites
+http://www.vulnweb.com/
+http://testphp.vulnweb.com/
+WP Website to run WPScan
+https://localwp.com
+https://wpdemo.net
+
+
+Prac 5:Social Engineering Toolkit. 
+
+1. Preparation (Avoid Port 80 Conflicts)
+
+sudo systemctl stop apache2
+hostname -I
+
+sudo setoolkit
+
+1 → Social-Engineering Attacks
+
+2 → Website Attack Vectors
+
+3 → Credential Harvester Attack Method
+4 --> Choose either:
+
+1 (Web Templates — fastest and never fails) → press Enter to accept your default Kali IP → select 2 (Google).
+
+
+2 (Site Cloner — matches your pasted text) → press Enter to accept your default Kali IP → enter [http://192.168.1.5/dvwa/login.php](http://192.168.1.5/dvwa/login.php) (your Metasploitable2 DVWA login page, which clones cleanly over HTTP).

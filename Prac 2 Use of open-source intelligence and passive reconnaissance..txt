@@ -1,0 +1,103 @@
+Prac2: Use of open-source intelligence and passive reconnaissance.
+
+Kali Credentials
+
+Username - kali
+Password - kali
+
+Metasploitable Credentials
+
+Username - msfadmin
+Password - msfadmin
+
+Windows XP Product Key
+T7C4Q-47VGM-R7J6B-VPJ84-JPJ93
+
+
+List of Demo websites of security testing purpose
+The following websites can be used for learning and pen testing web applications. These websites are vulnerable and can be used for security training purpose.
+http://demo.testfire.net
+http://testfire.net
+http://testphp.vulnweb.com
+http://testasp.vulnweb.com
+http://testaspnet.vulnweb.com
+http://zero.webappsecurity.com
+http://crackme.cenzic.com
+http://www.webscantest.com
+http://scanme.nmap.org/
+https://pentest-ground.com/
+Websites which can be used for Penetration testing
+Banking Website
+https://demo.testfire.net/login.jsp
+Ecommerce Website
+https://juice-shop.herokuapp.com/#/login
+Vulnerable Site for testing different attacks
+http://<your-metasploitable-ip>/mutillidae
+http://<your-metasploitable-ip>/dvwa
+More Vulnerable Test Websites
+http://www.vulnweb.com/
+http://testphp.vulnweb.com/
+WP Website to run WPScan
+https://localwp.com
+https://wpdemo.net
+
+
+Steps:
+1st
+
+search maltego and download :
+https://www.maltego.com/ account creation
+
+colayo2992@costcrown.com
+Salman@FIk123456
+
+Accept License 
+Log in to use the free online version of Maltego. 
+5 
+Click the next button to install transforms.
+Select Machine
+
+Footprint L1
+
+
+Step2:
+sudo apt install python3-pip
+
+sudo apt update && sudo apt install -y pipx
+pipx ensurepath
+pipx install osrframework
+
+Close and reopen your terminal once, then run your practical commands directly (no sudo needed):
+
+pipx runpip osrframework install "urllib3<2"
+
+usufy -n cyberhia -e json -o ~/usufy_results
+cat ~/usufy_results/profiles.json
+
+
+Step 3:
+cewl www.google.com -w google.text
+cat google.text
+
+
+step 4: open metasplot alos
+in Meta:
+ip a
+ifconfig
+
+Kali Linux terminal:
+sudo nmap -sV -O <TARGET_IP>
+
+
+Step 5B — Search Exploit in Metasploit:
+
+msfconsole
+>search ms08_067
+exit
+
+6. Install harvester:- 
+sudo apt update && sudo apt install -y theharvester
+theHarvester -d packtpub.com -b duckduckgo,crtsh,hackertarget,rapiddns -f harvester_report
+
+
+
